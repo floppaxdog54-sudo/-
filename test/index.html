@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой простой сайт</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-globe"></i>
+                ПростойСайт
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#features">Услуги</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Герой-секция -->
+        <section class="hero" id="home">
+            <div class="container">
+                <h1>Добро пожаловать на наш простой сайт</h1>
+                <p>Это пример современного, адаптивного сайта с чистой структурой и приятным дизайном. Все, что вам нужно для начала веб-разработки.</p>
+                <a href="#features" class="btn">Узнать больше</a>
+            </div>
+        </section>
+
+        <!-- Секция с возможностями -->
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="section-title">Наши преимущества</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Адаптивный дизайн</h3>
+                        <p>Сайт отлично выглядит на всех устройствах: от смартфонов до настольных компьютеров.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Высокая скорость</h3>
+                        <p>Оптимизированный код обеспечивает быструю загрузку страниц и плавную работу.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Чистый код</h3>
+                        <p>Структурированный, понятный код, который легко модифицировать и расширять.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "О нас" -->
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title">О нашем сайте</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Почему наш сайт особенный</h3>
+                        <p>Этот сайт создан с использованием только HTML и CSS, без сложных фреймворков. Он демонстрирует, как можно создать красивый и функциональный веб-сайт с помощью минимального кода.</p>
+                        <p>Все элементы полностью адаптивны и корректно отображаются на любых устройствах. Дизайн выполнен в современном стиле с приятными цветовыми переходами и анимациями.</p>
+                        <p>Вы можете использовать этот код как основу для создания собственного сайта, модифицируя его под свои задачи.</p>
+                        <br>
+                        <a href="#contact" class="btn">Связаться с нами</a>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Пример кода">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ПростойСайт</h3>
+                    <p>Пример современного, минималистичного веб-сайта, созданного с использованием чистого HTML и CSS.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#features">Услуги</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Примерная, 123</li>
+                        <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@prostoysite.ru</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 ПростойСайт. Все права защищены. | Создано с <i class="fas fa-heart" style="color:#ff4757;"></i> для веб-разработчиков</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
